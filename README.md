@@ -20,6 +20,7 @@ Language Used:
 | [0169-majority-element](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0347-top-k-frequent-elements) |
+| [2404-most-frequent-even-element](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/2404-most-frequent-even-element) |
 ## String
 |  |
 | ------- |
@@ -56,6 +57,7 @@ Language Used:
 | [0724-find-pivot-index](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/1732-find-the-highest-altitude) |
+| [2404-most-frequent-even-element](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/2404-most-frequent-even-element) |
 | [2761-prime-pairs-with-target-sum](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/2761-prime-pairs-with-target-sum) |
 ## Divide and Conquer
 |  |
@@ -75,6 +77,7 @@ Language Used:
 | ------- |
 | [0169-majority-element](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0347-top-k-frequent-elements) |
+| [2404-most-frequent-even-element](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/2404-most-frequent-even-element) |
 ## Quickselect
 |  |
 | ------- |
