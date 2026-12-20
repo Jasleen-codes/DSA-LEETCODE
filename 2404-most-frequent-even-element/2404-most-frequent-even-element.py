@@ -8,7 +8,7 @@ class Solution:
                 if count > max_count:
                     max_count = count
                     result = num
-                elif count == max_count and num < result-1:
+                elif count == max_count and num < result:
                     result = num
         return result 
         
