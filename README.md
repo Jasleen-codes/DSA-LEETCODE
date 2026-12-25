@@ -116,6 +116,7 @@ Language Used:
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0412-fizz-buzz) |
+| [0672-bulb-switcher-ii](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [2761-prime-pairs-with-target-sum](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/2761-prime-pairs-with-target-sum) |
 ## Enumeration
 |  |
@@ -133,8 +134,17 @@ Language Used:
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0136-single-number) |
+| [0672-bulb-switcher-ii](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0672-bulb-switcher-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0169-majority-element) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Jasleen-codes/DSA-LEETCODE/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
